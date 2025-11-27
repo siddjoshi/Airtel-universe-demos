@@ -1,0 +1,29 @@
+{
+  "name": "coverage-service",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "description": "Airtel 5G/4G Coverage Service with Recharge Plan Recommendations",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "jest --coverage",
+    "test:unit": "jest tests/unit",
+    "test:integration": "jest tests/integration"
+  },
+  "keywords": ["airtel", "5g", "4g", "coverage", "recharge"],
+  "author": "Airtel Digital Team",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0",
+    "supertest": "^7.1.4"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "collectCoverageFrom": [
+      "src/**/*.js",
+      "!src/index.js"
+    ]
+  }
+}
